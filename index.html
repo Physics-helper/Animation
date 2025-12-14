@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+    
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Физикийн томьёо туслагч</title>
+  <style>@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+.title{
+  animation: float 3s ease-in-out infinite;
+}
+
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f7f7fb; color: #222; }
+    h1 { margin-bottom: 8px; }
+    .card { background: #fff; border: 1px solid #e6e6ef; border-radius: 12px; padding: 16px; margin: 12px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.04); }
+    label { display: block; margin: 8px 0 4px; font-weight: 600; }
+    input, select { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #cfd1d8; }
+    button { margin-top: 12px; padding: 10px 14px; border: none; border-radius: 8px; background: #4f46e5; color: #fff; font-weight: 600; cursor: pointer; }
+    button:disabled { background: #aaa; cursor: not-allowed; }
+    .result { margin-top: 10px; padding: 10px; background: #eef2ff; border-radius: 8px; }
+    .formula { font-family: "Courier New", monospace; background: #f0f2f8; padding: 6px 8px; border-radius: 6px; display: inline-block; }
+    .note { color: #555; font-size: 14px; }
+  </style><head>
+  <meta charset="UTF-8">
+  <title>Физикийн томьёо туслагч</title>
+
+  <style>
+    .panel{
+        transition: max-height 0.5s ease, padding 0.4s ease;
+    }
+  </style><script>
+function toggleOhm(){
+  document.getElementById("ohmPanel").classList.toggle("show");
+}
+</script>
+
+</head>
+
+</head>
+<body>
+  <h1>Физикийн томьёо туслагч</h1>
+  <p class="note">Томьёо болон алхмуудыг харуулна.</p>
+
+  
+</script>
+
+</body>
+<p id="formulaName" style="font-weight: bold; margin-top: 10px;"></p>
+
+</html><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Физикийн Томьёоны Калькулятор</title>
+<style>
+    
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef2ff;
+        padding: 20px;
+    }
+
+    /* Гарчигны стиль */
+    .title {
+        background: #4f46e5;
+        color: white;
+        padding: 12px 16px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: bold;
+        width: fit-content;
+        transition: 0.3s;
+    }
+
+    .title:hover {
+        background: #4338ca;
+    }
+
+    /* Панел – урсаж гарч ирэх animation */
+    .panel {
+        max-height: 0;
+        overflow: hidden;
+        background: white;
+        border-radius: 10px;
+        margin-top: 10px;
+        padding: 0 16px;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+        box-shadow: 0 4px 10px #0002;
+    }
+
+    .panel.open {
+        max-height: 500px;
+        padding: 16px;
+    }
+
+    .calc input, .calc select {
+        padding: 8px;
+        margin: 5px;
+        width: 140px;
+        border-radius: 6px;
+        border: 1px solid #bdbdbd;
+    }
+
+    .btn {
+        padding: 10px 15px;
+        background: #4f46e5;
+        border: none;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    .btn:hover {
+        background: #4338ca;
+    }
+
+    .result {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #111;
+    }
+</style>
+</head>
+<body><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Омын хууль калькулятор</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef2ff;
+        padding: 20px;
+    }
+</style>
+</head>
+<body>
+
+<!-- ------------------- ГАРЧИГ ------------------- -->
+<div class="title" onclick="toggleOhm()">Омын хууль (V = I · R)</div>
+
+<!-- ------------------- ПАНЕЛ ------------------- -->
+<div id="ohmPanel" class="panel">
+
+    <div class="line"><b>Омын хуультай танилц</b></div>
+    <div class="line">Хүчдэл, гүйдэл, эсэргүүцлийн хамаарлыг тодорхойлдог.</div>
+
+    <div class="line"><b>Томьёо:</b> V = I · R</div>
+    <div class="line">V — Хүчдэл (вольт)</div>
+    <div class="line">I — Гүйдэл (ампер)</div>
+    <div class="line">R — Эсэргүүцэл (ом)</div>
+
+    <div class="line"><b>Бодох аргууд:</b></div>
+    <div class="line">V = I · R</div>
+    <div class="line">I = V / R</div>
+    <div class="line">R = V / I</div>
+
+    <div class="line" style="margin-top:20px;"><b>Омын хуулийн калькулятор</b></div>
+
+    <div class="line calc">
+        <input id="v" type="number" step="any" placeholder="V (хүчдэл)" />
+        <input id="i" type="number" step="any" placeholder="I (гуйдэл)" />
+        <input id="r" type="number" step="any" placeholder="R (эсэргүүцэл)" />
+        <button class="btn" onclick="calcOhm()">Бодох</button>
+        <button class="btn" style="background:#94a3b8;margin-left:8px;" onclick="clearWave()">Цэвэрлэх</button>
+    </div>
+
+    <div class="line result" id="ohm-result">Энд V, I, R–ийн нэг нь автоматаар гарна.</div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    window.toggleOhm = function() {
+        const panel = document.getElementById("ohmPanel");
+        panel.classList.toggle("open");
+        const lines = panel.querySelectorAll(".line");
+
+        if (panel.classList.contains("open")) {
+            lines.forEach((line, idx) => {
+                setTimeout(() => line.classList.add("show"), idx * 120);
+            });
+        } else {
+            lines.forEach(line => line.classList.remove("show"));
+        }
+    }
+
+    window.calcOhm = function() {
+        const v = parseFloat(document.getElementById("v").value);
+        const i = parseFloat(document.getElementById("i").value);
+        const r = parseFloat(document.getElementById("r").value);
+        const out = document.getElementById("ohm-result");
+
+        let V = isNaN(v) ? null : v;
+        let I = isNaN(i) ? null : i;
+        let R = isNaN(r) ? null : r;
+
+        let result = "";
+
+        if (V === null && I !== null && R !== null) {
+            result = `→ Хүчдэл V = ${(I*R).toFixed(3)} вольт`;
+        } else if (I === null && V !== null && R !== null && R !== 0) {
+            result = `→ Гүйдэл I = ${(V/R).toFixed(3)} ампер`;
+        } else if (R === null && V !== null && I !== null && I !== 0) {
+            result = `→ Эсэргүүцэл R = ${(V/I).toFixed(3)} ом`;
+        } else {
+            result = "⚠ 3 утгаас 2-г нь бөглөнө үү!";
+        }
+
+        out.innerHTML = result;
+    }
+
+});
+</script>
+
+</body>
+</html>
+
+</style>
+</head>
+<body>
+
+<!-- ------------------- ГАРЧИГ ------------------- -->
+<div class="title" onclick="toggleForce()"> Хүчний хууль (F = m · a)</div>
+
+<!-- ------------------- ПАНЕЛ ------------------- -->
+<div id="forcePanel" class="panel">
+
+    <div class="line"> <b>Хүч</b></div>
+    <div class="line"> Биеийн масс ба хурдны өөрчлөлтөөс хүчийг тодорхойлдог.</div>
+
+    <div class="line"> <b>Томьёо:</b> F = m · a</div>
+    <div class="line"> F — Хүч (ньютон, N)</div>
+    <div class="line"> m — Масс (кг)</div>
+    <div class="line"> a — Хурдны өөрчлөлт (m/s²)</div>
+
+    <div class="line" style="margin-top:20px;"><b> Хүчний калькулятор</b></div>
+
+    <div class="line calc">
+        <input id="F" type="number" step="any" placeholder="F (хүч)" />
+        <input id="m" type="number" step="any" placeholder="m (масс)" />
+        <input id="a" type="number" step="any" placeholder="a (хурдны өөрчлөлт)" />
+
+        <button class="btn" onclick="calcForce()">Бодох</button>
+        <button class="btn" style="background:#94a3b8;margin-left:8px;" onclick="clearWave()">Цэвэрлэх</button>
+    </div>
+
+    <div class="line result" id="force-result">Энд F, m, a–ийн нэг нь автоматаар гарна.</div>
+</div>
+
+<script>
+function toggleForce() {
+    const panel = document.getElementById("forcePanel");
+    panel.classList.toggle("open");
+
+    const lines = panel.querySelectorAll(".line");
+
+    if (panel.classList.contains("open")) {
+        lines.forEach((line, idx) => {
+            setTimeout(() => line.classList.add("show"), idx * 120);
+        });
+    } else {
+        lines.forEach(line => line.classList.remove("show"));
+    }
+}
+
+function calcForce() {
+    const Fval = parseFloat(document.getElementById("F").value);
+    const mval = parseFloat(document.getElementById("m").value);
+    const aval = parseFloat(document.getElementById("a").value);
+    const out = document.getElementById("force-result");
+
+    let F = isNaN(Fval) ? null : Fval;
+    let m = isNaN(mval) ? null : mval;
+    let a = isNaN(aval) ? null : aval;
+
+    let result = "";
+
+    // 1) F = m * a
+    if (F === null && m !== null && a !== null) {
+        result = `→ Хүч F = ${ (m * a).toFixed(3) } N`;
+    }
+    // 2) m = F / a
+    else if (m === null && F !== null && a !== null && a !== 0) {
+        result = `→ Масс m = ${ (F / a).toFixed(3) } кг`;
+    }
+    // 3) a = F / m
+    else if (a === null && F !== null && m !== null && m !== 0) {
+        result = `→ Хурдны өөрчлөлт a = ${ (F / m).toFixed(3) } m/s²`;
+    }
+    else {
+        result = "⚠ 3 утгаас 2-г нь бөглөнө үү!";
+    }
+
+    out.innerHTML = result;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Дулааны хэмжээ (Q = c·m·ΔT)</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef2ff;
+        padding: 20px;
+    }
+
+</style>
+</head>
+<body><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Потенциал энерги (PE = m·g·h)</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef2ff;
+        padding: 20px;
+    }
+    
+</style>
+</head>
+<body>
+
+<div class="title" onclick="togglePE()">Потенциал энерги (PE = m·g·h)</div>
+
+<div id="pePanel" class="panel">
+
+    <div class="line"><b>Потенциал энерги:</b> Обьектын масс ба өндөрт суурилан энерги тооцно.</div>
+    <div class="line">Томьёо: PE = m · g · h</div>
+    <div class="line">PE — Потенциал энерги (J)</div>
+    <div class="line">m — Масс (кг)</div>
+    <div class="line">g — Гравитацийн хурд (m/s²)</div>
+    <div class="line">h — Өндөр (м)</div>
+
+    <div class="line" style="margin-top:20px;"><b>Потенциал энерги калькулятор</b></div>
+
+    <div class="line calc">
+        <input id="PE" type="number" step="any" placeholder="PE (J)" />
+        <input id="mass" type="number" step="any" placeholder="m (кг)" />
+        <input id="g" type="number" step="any" placeholder="g (m/s²)" value="9.8" />
+        <input id="height" type="number" step="any" placeholder="h (м)" />
+
+        <button class="btn" onclick="calcPE()">Бодох</button>
+        <button class="btn" style="background:#94a3b8;margin-left:8px;" onclick="clearWave()">Цэвэрлэх</button>
+    </div>
+
+    <div class="line result" id="pe-result">Энд PE, m, h–ийн нэг нь автоматаар гарна.</div>
+</div>
+
+<script>
+function togglePE() {
+    const panel = document.getElementById("pePanel");
+    panel.classList.toggle("open");
+
+    const lines = panel.querySelectorAll(".line");
+
+    if (panel.classList.contains("open")) {
+        lines.forEach((line, idx) => {
+            setTimeout(() => line.classList.add("show"), idx * 120);
+        });
+    } else {
+        lines.forEach(line => line.classList.remove("show"));
+    }
+}
+
+function calcPE() {
+    const PEval = parseFloat(document.getElementById("PE").value);
+    const mval = parseFloat(document.getElementById("mass").value);
+    const gval = parseFloat(document.getElementById("g").value);
+    const hval = parseFloat(document.getElementById("height").value);
+    const out = document.getElementById("pe-result");
+
+    let PE = isNaN(PEval) ? null : PEval;
+    let m = isNaN(mval) ? null : mval;
+    let g = isNaN(gval) ? 9.8 : gval; // default 9.8
+    let h = isNaN(hval) ? null : hval;
+
+    let result = "";
+
+    // 1) PE = m * g * h
+    if (PE === null && m !== null && g !== null && h !== null) {
+        result = `→ Потенциал энерги PE = ${(m*g*h).toFixed(3)} J`;
+    }
+    // 2) m = PE / (g * h)
+    else if (m === null && PE !== null && g !== null && h !== null && g*h !== 0) {
+        result = `→ Масс m = ${(PE / (g*h)).toFixed(3)} кг`;
+    }
+    // 3) h = PE / (m * g)
+    else if (h === null && PE !== null && m !== null && g !== null && m*g !== 0) {
+        result = `→ Өндөр h = ${(PE / (m*g)).toFixed(3)} м`;
+    } 
+    else {
+        result = "3 утгаас 2-г бөглөнө үү!";
+    }
+
+    out.innerHTML = result;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Гэрлийн ойлт (E = h·f)</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef2ff;
+        padding: 20px;
+    }
+   
+</style>
+</head>
+<body>
+
+<div class="title" onclick="toggleLight()">Гэрлийн ойлт (E = h·f)</div>
+
+<div id="lightPanel" class="panel">
+
+    <div class="line"><b>Гэрлийн ойлт:</b> Фотон нэгжийн энерги нь давтамжтай шууд хамааралтай.</div>
+    <div class="line">Томьёо: E = h · f</div>
+    <div class="line">E — Фотоны энерги (жоули, J)</div>
+    <div class="line">h — Планкын тогтмол (6.626×10⁻³⁴ J·s)</div>
+    <div class="line">f — Давтамж (Hz)</div>
+
+    <div class="line" style="margin-top:20px;"><b>Гэрлийн ойлтын калькулятор</b></div>
+
+    <div class="line calc">
+        <input id="E" type="number" step="any" placeholder="E (J)" />
+        <input id="h" type="number" step="any" placeholder="h (J·s)" value="6.626e-34" />
+        <input id="f" type="number" step="any" placeholder="f (Hz)" />
+
+        <button class="btn" onclick="calcLight()">Бодох</button>
+        <button class="btn" style="background:#94a3b8;margin-left:8px;" onclick="clearWave()">Цэвэрлэх</button>
+    </div>
+
+    <div class="line result" id="light-result">Энд E, h, f–ийн нэг нь автоматаар гарна.</div>
+</div>
+
+<script>
+function toggleLight() {
+    const panel = document.getElementById("lightPanel");
+    panel.classList.toggle("open");
+
+    const lines = panel.querySelectorAll(".line");
+
+    if (panel.classList.contains("open")) {
+        lines.forEach((line, idx) => {
+            setTimeout(() => line.classList.add("show"), idx * 120);
+        });
+    } else {
+        lines.forEach(line => line.classList.remove("show"));
+    }
+}
+
+function calcLight() {
+    const Eval = parseFloat(document.getElementById("E").value);
+    const hval = parseFloat(document.getElementById("h").value);
+    const fval = parseFloat(document.getElementById("f").value);
+    const out = document.getElementById("light-result");
+
+    let E = isNaN(Eval) ? null : Eval;
+    let h = isNaN(hval) ? 6.626e-34 : hval;
+    let f = isNaN(fval) ? null : fval;
+
+    let result = "";
+
+    // 1) E = h * f
+    if (E === null && h !== null && f !== null) {
+        result = `E = ${(h*f).toExponential(3)} J`;
+    }
+    // 2) f = E / h
+    else if (f === null && E !== null && h !== null && h !== 0) {
+        result = `f = ${(E / h).toExponential(3)} Hz`;
+    }
+    // 3) h = E / f
+    else if (h === null && E !== null && f !== null && f !== 0) {
+        result = `h = ${(E / f).toExponential(3)} J·s`;
+    }
+    else {
+        result = "2 утга оруулна уу!";
+    }
+
+    out.innerHTML = result;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Гүйдлийн хүч (I = Q / t)</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#eef2ff;
+        padding:20px;
+    }
+    .note{
+        font-size:13px;
+        color:#6b7280;
+        margin-top:8px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="title" onclick="toggleI()">Гүйдлийн хүч (I = Q / t)</div>
+
+<div id="iPanel" class="panel">
+
+    <div class="line"><b>Томьёо:</b> I = Q / t</div>
+    <div class="line">I — Гүйдлийн хүч (A)</div>
+    <div class="line">Q — Цэнэг (C)</div>
+    <div class="line">t — Цаг (s)</div>
+
+    <div class="line" style="margin-top:16px;"><b>Калькулятор</b></div>
+
+    <div class="line calc">
+        <input id="I" type="number" step="any" placeholder="I (A)">
+        <input id="Q" type="number" step="any" placeholder="Q (C)">
+        <input id="t" type="number" step="any" placeholder="t (s)">
+
+        <button class="btn" onclick="calcI()">Бодох</button>
+        <button class="btn" style="background:#94a3b8;margin-left:8px;" onclick="clearI()">Цэвэрлэх</button>
+    </div>
+
+    <div class="line result" id="i-result">
+        2 утга оруулна уу (ж: I ба Q эсвэл Q ба t эсвэл I ба t).
+    </div>
+
+    <div class="line note">
+        Тайлбар: I = Q / t ; Q = I · t ; t = Q / I
+    </div>
+
+</div>
+
+<script>
+function toggleI(){
+    const panel = document.getElementById("iPanel");
+    panel.classList.toggle("open");
+
+    const lines = panel.querySelectorAll(".line");
+    if(panel.classList.contains("open")){
+        lines.forEach((line,i)=>{
+            setTimeout(()=>line.classList.add("show"), i*120);
+        });
+    }else{
+        lines.forEach(line=>line.classList.remove("show"));
+    }
+}
+
+function clearI(){
+    document.getElementById("I").value="";
+    document.getElementById("Q").value="";
+    document.getElementById("t").value="";
+    document.getElementById("i-result").textContent=
+        "2 утга оруулна уу (ж: I ба Q эсвэл Q ба t эсвэл I ба t).";
+}
+
+function calcI(){
+    const I = document.getElementById("I").value===""?null:parseFloat(document.getElementById("I").value);
+    const Q = document.getElementById("Q").value===""?null:parseFloat(document.getElementById("Q").value);
+    const t = document.getElementById("t").value===""?null:parseFloat(document.getElementById("t").value);
+
+    const out = document.getElementById("i-result");
+    const count = [I,Q,t].filter(v=>v!==null).length;
+
+    if(count<2){
+        out.textContent="Яг 2 утга оруулна уу.";
+        return;
+    }
+
+    if(I===null){
+        if(t===0){ out.textContent="t = 0 байж болохгүй."; return; }
+        out.textContent = "I = " + (Q/t) + " A";
+    }
+    else if(Q===null){
+        out.textContent = "Q = " + (I*t) + " C";
+    }
+    else if(t===null){
+        if(I===0){ out.textContent="I = 0 байж болохгүй."; return; }
+        out.textContent = "t = " + (Q/I) + " s";
+    }
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Конденсаторын багтаамж (C = Q / V)</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#eef2ff;
+        padding:20px;
+    }
+
+    .title{
+        background:#4AD4E8;
+        color:white;
+        padding:12px 16px;
+        border-radius:10px;
+        cursor:pointer;
+        font-size:20px;
+        font-weight:bold;
+        width:fit-content;
+        transition:0.3s;
+    }
+    .title:hover{ background:#2264CE; }
+
+    .panel{
+        max-height:0;
+        overflow:hidden;
+        background:white;
+        border-radius:10px;
+        margin-top:10px;
+        padding:0 16px;
+        transition:max-height 0.4s ease, padding 0.4s ease;
+        box-shadow:0 4px 12px #0002;
+    }
+    .panel.open{
+        max-height:800px;
+        padding:16px;
+    }
+
+    .line{
+        opacity:0;
+        transform:translateY(12px);
+        transition:0.4s ease;
+        margin:8px 0;
+        font-size:18px;
+    }
+    .line.show{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+    .calc input{
+        padding:8px;
+        margin:5px;
+        width:150px;
+        border-radius:6px;
+        border:1px solid #bdbdbd;
+    }
+
+    .btn{
+        padding:10px 15px;
+        background:#9333ea;
+        border:none;
+        color:white;
+        border-radius:8px;
+        cursor:pointer;
+        margin-top:10px;
+    }
+
+    .result{
+        margin-top:10px;
+        font-size:18px;
+        font-weight:bold;
+    }
+
+    .note{
+        font-size:13px;
+        color:#6b7280;
+        margin-top:8px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="title" onclick="toggleC()">Конденсаторын багтаамж (C = Q / V)</div>
+
+<div id="cPanel" class="panel">
+
+    <div class="line"><b>Томьёо:</b> C = Q / V</div>
+    <div class="line">C — Багтаамж (F)</div>
+    <div class="line">Q — Цэнэг (C)</div>
+    <div class="line">V — Хүчдэл (V)</div>
+
+    <div class="line" style="margin-top:16px;"><b>Калькулятор</b></div>
+
+    <div class="line calc">
+        <input id="C" type="number" step="any" placeholder="C (F)">
+        <input id="Q" type="number" step="any" placeholder="Q (C)">
+        <input id="V" type="number" step="any" placeholder="V (V)">
+
+        <button class="btn" onclick="calcC()">Бодох</button>
+        <button class="btn" style="background:#94a3b8;margin-left:8px;" onclick="clearC()">Цэвэрлэх</button>
+    </div>
+
+    <div class="line result" id="c-result">
+        2 утга оруулна уу (ж: C ба Q эсвэл Q ба V эсвэл C ба V).
+    </div>
+
+    <div class="line note">
+        Тайлбар: C = Q / V ; Q = C · V ; V = Q / C
+    </div>
+
+</div>
+
+<script>
+function toggleC(){
+    const panel = document.getElementById("cPanel");
+    panel.classList.toggle("open");
+
+    const lines = panel.querySelectorAll(".line");
+    if(panel.classList.contains("open")){
+        lines.forEach((line,i)=>{
+            setTimeout(()=>line.classList.add("show"), i*120);
+        });
+    }else{
+        lines.forEach(line=>line.classList.remove("show"));
+    }
+}
+
+function clearC(){
+    document.getElementById("C").value="";
+    document.getElementById("Q").value="";
+    document.getElementById("V").value="";
+    document.getElementById("c-result").textContent=
+        "2 утга оруулна уу (ж: C ба Q эсвэл Q ба V эсвэл C ба V).";
+}
+
+function calcC(){
+    const C = document.getElementById("C").value===""?null:parseFloat(document.getElementById("C").value);
+    const Q = document.getElementById("Q").value===""?null:parseFloat(document.getElementById("Q").value);
+    const V = document.getElementById("V").value===""?null:parseFloat(document.getElementById("V").value);
+
+    const out = document.getElementById("c-result");
+    const count = [C,Q,V].filter(v=>v!==null).length;
+
+    if(count<2){
+        out.textContent="Яг 2 утга оруулна уу.";
+        return;
+    }
+
+    if(C===null){
+        if(V===0){ out.textContent="V = 0 байж болохгүй."; return; }
+        out.textContent = "C = " + (Q/V) + " F";
+    }
+    else if(Q===null){
+        out.textContent = "Q = " + (C*V) + " C";
+    }
+    else if(V===null){
+        if(C===0){ out.textContent="C = 0 байж болохгүй."; return; }
+        out.textContent = "V = " + (Q/C) + " V";
+    }
+}
+</script>
+
+</body>
+</html><script>
+function calcC(){
+    const Cinput = document.getElementById("C").value;
+    const Qinput = document.getElementById("Q").value;
+    const Vinput = document.getElementById("V").value;
+
+    const C = Cinput === "" ? null : parseFloat(Cinput);
+    const Q = Qinput === "" ? null : parseFloat(Qinput);
+    const V = Vinput === "" ? null : parseFloat(Vinput);
+
+    const out = document.getElementById("c-result");
+
+    // яг 2 утга орсон эсэх
+    const filled = [C, Q, V].filter(v => v !== null).length;
+    if (filled !== 2) {
+        out.textContent = "Яг 2 утга оруулна уу.";
+        return;
+    }
+
+    // C = Q / V
+    if (C === null && Q !== null && V !== null) {
+        if (V === 0) {
+            out.textContent = "V = 0 байж болохгүй.";
+            return;
+        }
+        out.textContent = "C = " + (Q / V) + " F";
+    }
+
+    // Q = C * V  ✅ ЭНД ЗАСАГДСАН
+    else if (Q === null && C !== null && V !== null) {
+        out.textContent = "Q = " + (C * V) + " C";
+    }
+
+    // V = Q / C
+    else if (V === null && Q !== null && C !== null) {
+        if (C === 0) {
+            out.textContent = "C = 0 байж болохгүй.";
+            return;
+        }
+        out.textContent = "V = " + (Q / C) + " V";
+    }
+}
+</script>
+
+</body>
